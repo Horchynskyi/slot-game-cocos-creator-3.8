@@ -5,7 +5,7 @@ import { ESymbolMap } from 'db://assets/scripts/enums';
 export class GameConfig extends Config {
     public currencySign: string = '$';
 
-    public symbolSize = new Vec2(265, 250);
+    public symbolSize = new Vec2(227, 206);
 
     public reelsCount: number = 5;
     public rowsCount: number = 3;

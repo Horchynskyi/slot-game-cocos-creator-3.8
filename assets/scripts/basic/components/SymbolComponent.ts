@@ -22,6 +22,8 @@ export class SymbolComponent<TSymbolMap = any> extends Component {
         this._type = type;
 
         this.afterSymbolTypeChanged();
+
+        this.animationComponent?.onSymbolTypeChanged(type);
     }
 
     protected afterSymbolTypeChanged() {

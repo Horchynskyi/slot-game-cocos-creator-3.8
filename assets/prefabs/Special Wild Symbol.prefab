@@ -184,8 +184,8 @@
     },
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 244,
-      "height": 244
+      "width": 199,
+      "height": 196
     },
     "_anchorPoint": {
       "__type__": "cc.Vec2",
@@ -221,7 +221,7 @@
       "a": 255
     },
     "_spriteFrame": {
-      "__uuid__": "9c009e8b-5d58-4dc6-a48f-ef0e701420d5@f9941",
+      "__uuid__": "3009dc2b-2a30-4dc9-b868-cff7bc65b486@f9941",
       "__expectedType__": "cc.SpriteFrame"
     },
     "_type": 0,
@@ -353,7 +353,7 @@
     "__type__": "SymbolSpriteFramesOptions",
     "options": [],
     "defaultSpriteFrame": {
-      "__uuid__": "9c009e8b-5d58-4dc6-a48f-ef0e701420d5@f9941",
+      "__uuid__": "3009dc2b-2a30-4dc9-b868-cff7bc65b486@f9941",
       "__expectedType__": "cc.SpriteFrame"
     }
   },
